@@ -12,36 +12,36 @@ A growing collection of Data Structures and Algorithms problems practiced from s
 
 ## Array Problems
 
-The problem links below are the exact links recorded in the corresponding solution commit descriptions. Select a problem to practice it; use the Java link to view the repository solution.
+The problem links below are the exact links recorded in the corresponding solution commit descriptions. The numbering follows the repository's file numbering and preserves gaps for problems that will be completed later.
 
-| # | Problem | Java solution |
+| File # | Problem | Java solution |
 |---:|:--|:--|
 | 01 | [Largest Element in an Array](https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1) | [View solution](ARRAY/01.LargestElement.java) |
 | 02 | [Second Largest Element](https://www.geeksforgeeks.org/problems/second-largest3735/1) | [View solution](ARRAY/02.SecondLargestElement.java) |
 | 03 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/description/) | [View solution](ARRAY/03.CheckIfArrayIsSorted.java) |
 | 04 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/) | [View solution](ARRAY/04.RemoveDuplicatesFromSortedArray.java) |
-| 05 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/submissions/2207763423/) | [View solution](ARRAY/06.Movezeros.java) |
-| 06 | [Linear Search](https://www.geeksforgeeks.org/problems/who-will-win-1587115621/1) | [View solution](ARRAY/07.LinearSearch.java) |
-| 07 | [Union of Two Sorted Arrays](https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1) | [View solution](ARRAY/08.UnionOfTwoSortedArrays.java) |
-| 08 | [Missing Number](https://leetcode.com/problems/missing-number/submissions/2208854603/) | [View solution](ARRAY/09.MissingNumber.java) |
-| 09 | [Maximum Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | [View solution](ARRAY/10.MaximumConsecutiveOnes.java) |
-| 10 | [Single Number](https://leetcode.com/problems/single-number/) | [View solution](ARRAY/11.SingeNumber.java) |
-| 11 | [Two Sum](https://leetcode.com/problems/two-sum/) | [View solution](ARRAY/13.2Sum.java) |
-| 12 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | [View solution](ARRAY/14.Sort0,1,2.java) |
-| 13 | [Majority Element](https://leetcode.com/problems/majority-element/) | [View solution](ARRAY/15.MajorityElement.java) |
-| 14 | [Maximum Subarray Sum](https://leetcode.com/problems/maximum-subarray/) | [View solution](ARRAY/16.MaximumSubArraySum.java) |
-| 15 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/) | [View solution](ARRAY/17.BestTimeToBuyAndSellStocks.java) |
-| 16 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | [View solution](ARRAY/18.RearrangeArrayElementsBySign.java) |
-| 17 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | [View solution](ARRAY/19.NextPermutation.java) |
-| 18 | [Leaders in an Array](https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1) | [View solution](ARRAY/20.LeaderInArray.java) |
-| 19 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | [View solution](ARRAY/21.LongestConsecutiveSequesnce.java) |
-| 20 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | [View solution](ARRAY/22,SetMatrixZero.java) |
-| 21 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | [View solution](ARRAY/23.RotateImage.java) |
-| 22 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/description/) | [View solution](ARRAY/24.SpiralMatrix.java) |
-| 23 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | [View solution](ARRAY/26.MajorityElementSecond.java) |
-| 24 | [3Sum](https://leetcode.com/problems/3sum/) | [View solution](ARRAY/27.3Sum.java) |
-| 25 | [4Sum](https://leetcode.com/problems/4sum/) | [View solution](ARRAY/28.4Sum.java) |
-| 26 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | [View solution](ARRAY/30.MergeIntervals.java) |
+| 06 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/submissions/2207763423/) | [View solution](ARRAY/06.Movezeros.java) |
+| 07 | [Linear Search](https://www.geeksforgeeks.org/problems/who-will-win-1587115621/1) | [View solution](ARRAY/07.LinearSearch.java) |
+| 08 | [Union of Two Sorted Arrays](https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1) | [View solution](ARRAY/08.UnionOfTwoSortedArrays.java) |
+| 09 | [Missing Number](https://leetcode.com/problems/missing-number/submissions/2208854603/) | [View solution](ARRAY/09.MissingNumber.java) |
+| 10 | [Maximum Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | [View solution](ARRAY/10.MaximumConsecutiveOnes.java) |
+| 11 | [Single Number](https://leetcode.com/problems/single-number/) | [View solution](ARRAY/11.SingeNumber.java) |
+| 13 | [Two Sum](https://leetcode.com/problems/two-sum/) | [View solution](ARRAY/13.2Sum.java) |
+| 14 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | [View solution](ARRAY/14.Sort0,1,2.java) |
+| 15 | [Majority Element](https://leetcode.com/problems/majority-element/) | [View solution](ARRAY/15.MajorityElement.java) |
+| 16 | [Maximum Subarray Sum](https://leetcode.com/problems/maximum-subarray/) | [View solution](ARRAY/16.MaximumSubArraySum.java) |
+| 17 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/) | [View solution](ARRAY/17.BestTimeToBuyAndSellStocks.java) |
+| 18 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | [View solution](ARRAY/18.RearrangeArrayElementsBySign.java) |
+| 19 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | [View solution](ARRAY/19.NextPermutation.java) |
+| 20 | [Leaders in an Array](https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1) | [View solution](ARRAY/20.LeaderInArray.java) |
+| 21 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | [View solution](ARRAY/21.LongestConsecutiveSequesnce.java) |
+| 22 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | [View solution](ARRAY/22,SetMatrixZero.java) |
+| 23 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | [View solution](ARRAY/23.RotateImage.java) |
+| 24 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/description/) | [View solution](ARRAY/24.SpiralMatrix.java) |
+| 26 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | [View solution](ARRAY/26.MajorityElementSecond.java) |
+| 27 | [3Sum](https://leetcode.com/problems/3sum/) | [View solution](ARRAY/27.3Sum.java) |
+| 28 | [4Sum](https://leetcode.com/problems/4sum/) | [View solution](ARRAY/28.4Sum.java) |
+| 30 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | [View solution](ARRAY/30.MergeIntervals.java) |
 
 ## How to Practice
 
