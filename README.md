@@ -74,4 +74,4 @@ java -cp ARRAY LargestElement
 
 ## About
 
-Maintained by [Kanishk Raheja](https://github.com/kanishk-raheja) as a personal DSA practice sheet and learning resource. Solutions are managed with [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0).
+Maintained by [Kanishk Raheja](https://github.com/kanishk-raheja) as a personal DSA practice sheet and learning resource.
