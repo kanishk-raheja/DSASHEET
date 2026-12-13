@@ -8,7 +8,10 @@ A growing collection of Data Structures and Algorithms problems practiced from s
 
 | Topic | Problems solved | Folder |
 |:--|--:|:--|
-| [Arrays](#array-problems) | 23 | [ARRAY](ARRAY/) |
+| [Arrays](#array-problems) | 27 | [ARRAY](ARRAY/) |
+| [Linked Lists](#linked-list-problems) | 2 | [LinkedList](LinkedList/) |
+
+**Total solutions:** 29
 
 ## Array Problems
 
@@ -35,10 +38,21 @@ The problem links below are the exact links recorded in the corresponding soluti
 | 19 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | [View solution](ARRAY/19.NextPermutation.java) |
 | 20 | [Leaders in an Array](https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1) | [View solution](ARRAY/20.LeaderInArray.java) |
 | 21 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | [View solution](ARRAY/21.LongestConsecutiveSequesnce.java) |
+| 22 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | [View solution](ARRAY/22,SetMatrixZero.java) |
+| 23 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | [View solution](ARRAY/23.RotateImage.java) |
+| 24 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | [View solution](ARRAY/24.SpiralMatrix.java) |
 | 26 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | [View solution](ARRAY/26.MajorityElementSecond.java) |
 | 27 | [3Sum](https://leetcode.com/problems/3sum/) | [View solution](ARRAY/27.3Sum.java) |
 | 28 | [4Sum](https://leetcode.com/problems/4sum/) | [View solution](ARRAY/28.4Sum.java) |
+| 30 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | [View solution](ARRAY/30.MergeIntervals.java) |
 | 31 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | [View solution](ARRAY/31Merge2sortedArray.java) |
+
+## Linked List Problems
+
+| File # | Problem | Java solution |
+|---:|:--|:--|
+| 01 | [Convert Array to Linked List](https://www.geeksforgeeks.org/problems/linked-list-in-c/1) | [View solution](LinkedList/01.ArrayToLinkedList.java) |
+| 03 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | [View solution](LinkedList/03.DeleteNode.java) |
 
 ## How to Practice
 
@@ -54,8 +68,8 @@ The problem links below are the exact links recorded in the corresponding soluti
 ```text
 DSASHEET/
 ├── ARRAY/       Array problem solutions in Java
-├── README.md    Topic index and practice links
-└── stats.json   LeetHub progress metadata
+├── LinkedList/  Linked list problem solutions in Java
+└── README.md    Topic index and practice links
 ```
 
 Solution filenames retain their original sequence numbers; gaps in the numbering are intentional.
